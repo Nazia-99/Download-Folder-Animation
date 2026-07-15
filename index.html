@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Folder Download Animation</title>
+  <link rel="stylesheet" href="code-with-nazia.css"/>
+</head>
+<body>
+
+  <div class="download">
+    <svg class="folder-back" viewBox="0 0 48 48">
+      <path d="
+        M  3.50  7.50
+        C  3.50  5.29   5.28  3.50   7.49  3.50
+        C 13.17  3.50  23.18  3.50  26.00  3.50
+        C 30.00  3.50  28.00  6.00  32.00  6.00
+        C 34.21  6.00  37.87  6.00  40.71  6.00
+        C 42.93  6.00  44.73  7.82  44.71 10.04
+        L 44.54 25.04
+        C 44.52 27.24  42.74 29.00  40.54 29.00
+        H  7.50
+        C  5.29 29.00   3.50 27.21   3.50 25.00
+        V  7.50
+        Z
+      " fill="#32AF75"/>
+    </svg>
+    <div class="page-1"></div>
+    <div class="page-2"></div>
+    <svg class="folder-front" viewBox="0 0 48 48">
+      <defs>
+        <linearGradient id="gradient" x1="0%" y1="0%" x2="0%" y2="100%">
+          <stop offset="0%" style="stop-color:#47DB99;stop-opacity:1" />
+          <stop offset="100%" style="stop-color:#2EA16D;stop-opacity:1" />
+        </linearGradient>
+      </defs>
+      <path d="
+        M  2.36 24.31
+        C  2.17 23.09   3.11 22.00   4.34 22.00
+        H 40.90
+        C 41.80 22.00  42.33 23.00  41.83 23.75
+        L 41.40 24.40
+        C 41.16 24.76  41.16 25.24  41.40 25.60
+        V 25.60
+        C 41.73 26.10  42.40 26.23  42.90 25.90
+        L 43.50 25.50
+        V 25.50
+        C 44.75 24.88  46.17 25.93  45.94 27.31
+        L 43.57 41.17
+        C 43.24 43.09  41.57 44.50  39.63 44.50
+        H  7.50
+        C  6.95 44.50   5.28 43.06   4.97 41.11
+        L  2.36 24.31
+        Z
+      " fill="url(#gradient)"/>
+    </svg>
+  </div>
+  
+  
+  
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
